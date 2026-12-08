@@ -1,3 +1,3 @@
 FROM almalinux:9
-RUN dnf nginx install -y
+RUN dnf install nginx -y
 CMD ["sleep","200"]
